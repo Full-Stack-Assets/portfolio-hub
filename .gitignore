@@ -12,6 +12,4 @@ out/
 
 # Debug
 npm-debug.log*
-
-# Vercel
-.vercel
+*.tsbuildinfo
